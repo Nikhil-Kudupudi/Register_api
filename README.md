@@ -55,6 +55,5 @@ Prerequisites: .NET 6 SDK and a SQL Server instance.
 - Passwords (and a confirm-password field) and PAN values are stored and returned as plain text; there is no hashing, authentication or authorization.
 - No input validation; the entity is bound directly to requests.
 - No EF migrations or schema script, and no automated tests.
-- A machine-specific connection string is committed and duplicated in code; move it to user secrets or environment variables.
 - `Startup.cs` and the `WeatherForecast` sample are unused template leftovers.
 - Intended as a demo only, not for production use.
